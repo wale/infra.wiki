@@ -1,0 +1,1 @@
+Welcome to the mirrors.wale.id.au wiki. This wiki is currently under development, and thus, won't have much information about the mirrors as of now.
